@@ -1,8 +1,28 @@
 {
+  "name": "Discord-bot",
+  "version": "1.0.0",
+  "description" : "",
+  "main": "main.js",
+  "scripts": {
+    "start": "node ./main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ina6876/Discord-bot.git"
+  },
+  "author": "Ina",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ina6876/Discord-bot.git/issues"
+  },
+  "homepage": "https://github.com/Ina6876/Discord-bot.git#readme",
   "dependencies": {
     "discord.js": "^14.27.0",
     "dotenv": "^17.4.2",
     "mongoose": "^9.9.4",
     "openai": "^7.5.0"
+  },
+  "engines": {
+    "node": "24.19.0"
   }
 }
